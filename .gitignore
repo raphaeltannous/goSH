@@ -18,8 +18,9 @@
 !README.md
 !LICENSE
 
+!Dockerfile
+
 # !Makefile
 
 # ...even if they are in subdirectories
 !*/
-

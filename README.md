@@ -2,9 +2,13 @@
 
 goSH is a command line shell written in go using only the standard library. I built goSH following [codecrafters' "Build Your Own Shell"](https://app.codecrafters.io/courses/shell/overview) challenge.
 
-Codecrafters profile: [app.codecrafters.io/users/raphaeltannous](https://app.codecrafters.io/users/raphaeltannous).
+My codecrafters profile: [app.codecrafters.io/users/raphaeltannous](https://app.codecrafters.io/users/raphaeltannous).
 
 No AI is used during the process.
+
+## Video Showcase
+
+[![Showcase Video](https://cdn.riyt.dev/readme/goSH/showcase-thumbnail.jpg)](https://cdn.riyt.dev/readme/goSH/showcase.mp4)
 
 # Features
 
@@ -49,7 +53,7 @@ cd goSH
 
 docker build -t gosh .
 
-docker run -it gosh
+docker run -it --rm gosh
 ```
 
 # LICENSE

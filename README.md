@@ -33,7 +33,7 @@ No AI is used during the process.
 You can install `goSH` using go:
 
 ```sh
-go install codeberg.org/raphaeltannous/goSH@latest
+go install codeberg.org/raphaeltannous/goSH/cmd/goSH@latest
 
 # Run goSH
 goSH

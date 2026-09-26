@@ -29,7 +29,7 @@ No AI is used during the process.
 - Stdout/Stderr redirect to file.
 - Background jobs.
 - Pipelines.
-- Persistant history if `HISTFILE` is provided.
+- Persistent history if `HISTFILE` is provided.
 - Custom variables using `declare`.
 
 # Installing
